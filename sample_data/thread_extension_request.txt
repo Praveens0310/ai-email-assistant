@@ -1,0 +1,24 @@
+From: Priya Sharma <priya.sharma@example.com>
+To: Rahul Verma <rahul.verma@example.com>
+Date: 1 Dec 2026, 10:24 IST
+Subject: Project deadline — request for a one-week extension
+
+Hi Rahul,
+
+I hope you're doing well. I'm writing about the customer onboarding
+dashboard project, which is currently due on 10 December.
+
+The core reports are finished, but the testing phase is taking longer
+than planned. We found three issues in the payment flow that need to be
+fixed and re-tested before we can ship. Could we move the deadline to
+17 December? That would give the QA team enough time to run the full
+regression suite.
+
+I will share a daily progress update so you always know where things
+stand, and I can walk you through the remaining work on a quick call
+tomorrow if that helps.
+
+Please let me know if the new date works for you.
+
+Best regards,
+Priya

@@ -1,0 +1,25 @@
+From: Arjun Mehta <arjun.mehta@example.com>
+To: Team <team@example.com>
+Date: 28 Nov 2026, 15:02 IST
+Subject: Interview schedule for Data Analyst candidates
+
+Hi everyone,
+
+We have shortlisted six candidates for the Data Analyst role and the
+interviews start next Monday. Each candidate will go through two rounds:
+a 45-minute technical round covering SQL, Excel and a short case study,
+followed by a 30-minute HR round with the hiring manager.
+
+The technical panel is Neha (SQL and data modelling), Rohan (Excel and
+dashboards) and me (case study). Please block your calendars for Monday
+and Tuesday mornings, from 9:30 to 12:30, and confirm your availability
+by Friday evening so I can send the final schedule to the candidates.
+
+One more thing: the case study uses the customer support ticket data
+from last quarter, so please review the dataset before your round. If
+anyone has a conflict, let me know by Thursday and I will rearrange the
+slots. The offer letters need to go out by 12 December, so we cannot
+afford delays in the schedule.
+
+Thanks,
+Arjun
